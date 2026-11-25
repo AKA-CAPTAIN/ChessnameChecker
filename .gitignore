@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+available_chess_names.txt
