@@ -1,14 +1,18 @@
-# ChessName Finder
+# chessname finder
 
-A small async Python CLI that generates clean usernames and checks which ones are free on Chess.com, using their public player API.
+a small python cli that checks if a username is free on chess.com.
+
+## run (this)
 
 ```bash
-git clone https://github.com/AKA-CAPTAIN/ChessnameChecker.git
-cd ChessnameChecker
 pip install -r requirements.txt
 python chessname.py
 ```
 
-For each candidate it asks `https://api.chess.com/pub/player/<name>`; an empty answer means the name is available. Since it is a public API, be reasonable with how often you run it.
+the first line installs the packages it needs. the second starts the tool.
+it asks the public chess.com api about every name you give it. if the answer is empty, the name is free.
+be patient with it: it is a public api and it does not like fast requests.
 
-MIT, copyright (c) 2026 AKA-CAPTAIN.
+## license
+
+mit, copyright (c) 2026 aka-captain
